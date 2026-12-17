@@ -1,0 +1,720 @@
+{
+  "wal": {
+    "rows": [
+      {
+        "mode": "Per-Shard (8 Independent Streams)",
+        "tier": "S3 Standard Model (zero-RTT local)",
+        "window_ms": 5.0,
+        "total_txs": 8000,
+        "elapsed_ms": 1554.6584129999999,
+        "throughput_tps": 5145.824917618093,
+        "puts_issued": 991,
+        "puts_per_1k_tx": 123.875,
+        "compression_ratio": 1.0,
+        "latency": {
+          "samples": 8000,
+          "min_us": 22,
+          "p50_us": 6215,
+          "p95_us": 6627,
+          "p99_us": 6755,
+          "max_us": 7007,
+          "mean_us": 6201.312125
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 80271.0
+      },
+      {
+        "mode": "Consolidated (1 Stream, 5ms)",
+        "tier": "S3Standard",
+        "window_ms": 5.0,
+        "total_txs": 8000,
+        "elapsed_ms": 1595.290988,
+        "throughput_tps": 5014.759100488318,
+        "puts_issued": 250,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 11.504859494722732,
+        "latency": {
+          "samples": 8000,
+          "min_us": 5112,
+          "p50_us": 6491,
+          "p95_us": 6667,
+          "p99_us": 6799,
+          "max_us": 7331,
+          "mean_us": 6377.100000000001
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 2592.0
+      },
+      {
+        "mode": "Consolidated (1 Stream, 2ms)",
+        "tier": "S3Standard",
+        "window_ms": 2.0,
+        "total_txs": 8000,
+        "elapsed_ms": 767.816226,
+        "throughput_tps": 10419.159857661045,
+        "puts_issued": 250,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 11.450817687081047,
+        "latency": {
+          "samples": 8000,
+          "min_us": 2070,
+          "p50_us": 3103,
+          "p95_us": 3163,
+          "p99_us": 3391,
+          "max_us": 3483,
+          "mean_us": 3068.19625
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 6480.0
+      },
+      {
+        "mode": "Consolidated Dual-AZ Express (5ms)",
+        "tier": "S3ExpressOneZone { dual_az: true }",
+        "window_ms": 5.0,
+        "total_txs": 8000,
+        "elapsed_ms": 1587.702988,
+        "throughput_tps": 5038.725794726539,
+        "puts_issued": 250,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 11.500741169073745,
+        "latency": {
+          "samples": 8000,
+          "min_us": 5096,
+          "p50_us": 6483,
+          "p95_us": 6699,
+          "p99_us": 6855,
+          "max_us": 7443,
+          "mean_us": 6347.410500000001
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 1171.5839999999998
+      },
+      {
+        "mode": "Consolidated S3 Standard (Sim RTT 22ms)",
+        "tier": "S3Standard",
+        "window_ms": 5.0,
+        "total_txs": 1024,
+        "elapsed_ms": 947.131877,
+        "throughput_tps": 1081.1588384539189,
+        "puts_issued": 32,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 14.348183932724995,
+        "latency": {
+          "samples": 1024,
+          "min_us": 28256,
+          "p50_us": 29647,
+          "p95_us": 30223,
+          "p99_us": 30303,
+          "max_us": 30303,
+          "mean_us": 29571.390625
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 2592.0
+      },
+      {
+        "mode": "Consolidated S3 Express 2-AZ (Sim RTT 4.5ms)",
+        "tier": "S3ExpressOneZone { dual_az: true }",
+        "window_ms": 5.0,
+        "total_txs": 1024,
+        "elapsed_ms": 382.471155,
+        "throughput_tps": 2677.3260848912905,
+        "puts_issued": 32,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 14.115203520352035,
+        "latency": {
+          "samples": 1024,
+          "min_us": 11184,
+          "p50_us": 11743,
+          "p95_us": 12975,
+          "p99_us": 12999,
+          "max_us": 13023,
+          "mean_us": 11927.1015625
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 1171.5839999999998
+      },
+      {
+        "mode": "Consolidated Local NVMe fdatasync (0.5ms)",
+        "tier": "Local NVMe Raft-style Journal",
+        "window_ms": 0.5,
+        "total_txs": 4096,
+        "elapsed_ms": 199.774242,
+        "throughput_tps": 20503.14374362637,
+        "puts_issued": 128,
+        "puts_per_1k_tx": 31.25,
+        "compression_ratio": 15.184643423512982,
+        "latency": {
+          "samples": 4096,
+          "min_us": 1068,
+          "p50_us": 1140,
+          "p95_us": 2127,
+          "p99_us": 2289,
+          "max_us": 2299,
+          "mean_us": 1554.231689453125
+        },
+        "modeled_monthly_api_cost_at_50k_tps_usd": 0.0
+      }
+    ],
+    "cold_replay_txs": 4096,
+    "cold_replay_ms": 4.17364,
+    "cold_replay_tx_per_sec": 981397.5330886228
+  },
+  "keys_occ": {
+    "key_strategies": [
+      {
+        "strategy": "Sequential (BIGSERIAL)",
+        "total_keys": 20000,
+        "num_shards": 8,
+        "max_shard_keys": 20000,
+        "min_shard_keys": 0,
+        "shard_skew_ratio": 8.0,
+        "sst_blocks_touched_for_recent_500_reads": 6,
+        "cache_hit_rate_on_working_set": 0.9861111111111112
+      },
+      {
+        "strategy": "Random UUIDv4",
+        "total_keys": 20000,
+        "num_shards": 8,
+        "max_shard_keys": 2590,
+        "min_shard_keys": 2461,
+        "shard_skew_ratio": 1.036,
+        "sst_blocks_touched_for_recent_500_reads": 50,
+        "cache_hit_rate_on_working_set": 0.9424603174603174
+      },
+      {
+        "strategy": "Bucketed UUIDv7 (64 buckets)",
+        "total_keys": 20000,
+        "num_shards": 8,
+        "max_shard_keys": 3233,
+        "min_shard_keys": 2111,
+        "shard_skew_ratio": 1.2932,
+        "sst_blocks_touched_for_recent_500_reads": 47,
+        "cache_hit_rate_on_working_set": 0.9454365079365079
+      }
+    ],
+    "occ_contention": [
+      {
+        "workload": "Single-Shard Uniform (1M keys)",
+        "shards_per_tx": 1,
+        "total_attempts": 4800,
+        "committed": 4800,
+        "conflicts_40001": 0,
+        "conflict_rate_pct": 0.0,
+        "throughput_tps": 12388.916490219028
+      },
+      {
+        "workload": "Multi-Shard 2PC Uniform (1M keys)",
+        "shards_per_tx": 3,
+        "total_attempts": 4800,
+        "committed": 4800,
+        "conflicts_40001": 0,
+        "conflict_rate_pct": 0.0,
+        "throughput_tps": 12381.503689513986
+      },
+      {
+        "workload": "Multi-Shard 2PC Hot Contention (32 keys)",
+        "shards_per_tx": 2,
+        "total_attempts": 4800,
+        "committed": 1495,
+        "conflicts_40001": 3305,
+        "conflict_rate_pct": 68.85416666666667,
+        "throughput_tps": 8350.907524960317
+      }
+    ]
+  },
+  "oltp_fastpath": {
+    "point_lookups": [
+      {
+        "path_name": "DataFusion Full Planner (4 partitions)",
+        "queries": 200,
+        "throughput_qps": 179.65206251486123,
+        "latency": {
+          "samples": 200,
+          "min_us": 3986,
+          "p50_us": 4891,
+          "p95_us": 8671,
+          "p99_us": 9047,
+          "max_us": 9751,
+          "mean_us": 5564.630000000003
+        }
+      },
+      {
+        "path_name": "DataFusion Single-Partition Reused Ctx",
+        "queries": 300,
+        "throughput_qps": 170.4773338184194,
+        "latency": {
+          "samples": 300,
+          "min_us": 2982,
+          "p50_us": 6243,
+          "p95_us": 6379,
+          "p99_us": 7567,
+          "max_us": 9879,
+          "mean_us": 5865.1
+        }
+      },
+      {
+        "path_name": "AsuraDB FastPlan Bypass (In-Process + foyer)",
+        "queries": 1500,
+        "throughput_qps": 27782.484336420548,
+        "latency": {
+          "samples": 1500,
+          "min_us": 20,
+          "p50_us": 35,
+          "p95_us": 38,
+          "p99_us": 57,
+          "max_us": 60,
+          "mean_us": 35.42666666666667
+        }
+      },
+      {
+        "path_name": "End-to-End TCP pgwire FastPlan",
+        "queries": 600,
+        "throughput_qps": 13458.744607333389,
+        "latency": {
+          "samples": 600,
+          "min_us": 57,
+          "p50_us": 71,
+          "p95_us": 76,
+          "p99_us": 160,
+          "max_us": 401,
+          "mean_us": 73.69666666666667
+        }
+      }
+    ],
+    "filters": [
+      {
+        "filter_type": "L0 Blocked Bloom (10 bits/key)",
+        "num_keys": 200000,
+        "memory_bytes": 250048,
+        "bits_per_key": 10.00192,
+        "empirical_fpr_pct": 1.158,
+        "build_ms": 1.474383,
+        "probe_mops": 63.44006278028613
+      },
+      {
+        "filter_type": "L1 Compact Ribbon (GF(2) 7-bit)",
+        "num_keys": 200000,
+        "memory_bytes": 191625,
+        "bits_per_key": 7.665,
+        "empirical_fpr_pct": 0.75,
+        "build_ms": 46.811208,
+        "probe_mops": 32.29384818339031
+      }
+    ]
+  },
+  "olap_vortex": {
+    "format_comparison": [
+      {
+        "format": "Vortex 0.97 (BtrBlocks + ZonedLayout)",
+        "rows": 100000,
+        "file_size_bytes": 375380,
+        "write_ms": 11.870762,
+        "write_rows_per_sec": 8424059.045240736,
+        "hot_full_scan_ms": 2.256175,
+        "hot_selective_scan_ms": 0.624758,
+        "s3_sim_selective_scan_ms": 41.817031,
+        "s3_sim_gets": 2
+      },
+      {
+        "format": "Parquet Zstd (Default)",
+        "rows": 100000,
+        "file_size_bytes": 438273,
+        "write_ms": 12.911951,
+        "write_rows_per_sec": 7744762.971916483,
+        "hot_full_scan_ms": 2.461052,
+        "hot_selective_scan_ms": 2.706648,
+        "s3_sim_selective_scan_ms": 45.069861,
+        "s3_sim_gets": 5
+      },
+      {
+        "format": "Parquet Zstd (Tuned: 64KiB Page Index, No-Dict)",
+        "rows": 100000,
+        "file_size_bytes": 461283,
+        "write_ms": 27.077123,
+        "write_rows_per_sec": 3693154.549691265,
+        "hot_full_scan_ms": 9.49213,
+        "hot_selective_scan_ms": 6.147264000000001,
+        "s3_sim_selective_scan_ms": 293.63809699999996,
+        "s3_sim_gets": 65
+      }
+    ],
+    "dv_sweep": [
+      {
+        "tombstone_pct": 0.1,
+        "deleted_rows": 100,
+        "dv_blob_bytes": 244,
+        "pushdown_scan_ms": 3.7250590000000003,
+        "post_filter_scan_ms": 9.182315,
+        "pushdown_speedup": 2.4650119635688985,
+        "read_amplification": 1.001001001001001
+      },
+      {
+        "tombstone_pct": 1.0,
+        "deleted_rows": 1000,
+        "dv_blob_bytes": 2044,
+        "pushdown_scan_ms": 3.337834,
+        "post_filter_scan_ms": 7.515959,
+        "pushdown_speedup": 2.251747390673113,
+        "read_amplification": 1.0101010101010102
+      },
+      {
+        "tombstone_pct": 5.0,
+        "deleted_rows": 5000,
+        "dv_blob_bytes": 10044,
+        "pushdown_scan_ms": 3.523939,
+        "post_filter_scan_ms": 8.441766,
+        "pushdown_speedup": 2.3955482770842513,
+        "read_amplification": 1.0526315789473684
+      },
+      {
+        "tombstone_pct": 10.0,
+        "deleted_rows": 10000,
+        "dv_blob_bytes": 15128,
+        "pushdown_scan_ms": 3.262321,
+        "post_filter_scan_ms": 6.233301999999999,
+        "pushdown_speedup": 1.910695483369049,
+        "read_amplification": 1.1111111111111112
+      },
+      {
+        "tombstone_pct": 15.0,
+        "deleted_rows": 15000,
+        "dv_blob_bytes": 16390,
+        "pushdown_scan_ms": 2.6863770000000002,
+        "post_filter_scan_ms": 5.353835,
+        "pushdown_speedup": 1.992957429281147,
+        "read_amplification": 1.1764705882352942
+      },
+      {
+        "tombstone_pct": 25.0,
+        "deleted_rows": 25000,
+        "dv_blob_bytes": 16428,
+        "pushdown_scan_ms": 2.718572,
+        "post_filter_scan_ms": 5.549097000000001,
+        "pushdown_speedup": 2.0411808111022993,
+        "read_amplification": 1.3333333333333333
+      },
+      {
+        "tombstone_pct": 50.0,
+        "deleted_rows": 50000,
+        "dv_blob_bytes": 16428,
+        "pushdown_scan_ms": 2.055853,
+        "post_filter_scan_ms": 4.088001,
+        "pushdown_speedup": 1.9884695063314353,
+        "read_amplification": 2.0
+      }
+    ],
+    "coalescing": [
+      {
+        "max_span_kib": 64,
+        "raw_range_requests": 256,
+        "coalesced_gets": 128,
+        "get_reduction_factor": 2.0,
+        "useful_bytes": 5767168,
+        "fetched_bytes": 6815744,
+        "waste_pct": 15.384615384615385,
+        "modeled_s3_get_cost_per_1m_reqs_usd": 0.2
+      },
+      {
+        "max_span_kib": 256,
+        "raw_range_requests": 256,
+        "coalesced_gets": 32,
+        "get_reduction_factor": 8.0,
+        "useful_bytes": 5767168,
+        "fetched_bytes": 7598080,
+        "waste_pct": 24.097035040431265,
+        "modeled_s3_get_cost_per_1m_reqs_usd": 0.05
+      },
+      {
+        "max_span_kib": 1024,
+        "raw_range_requests": 256,
+        "coalesced_gets": 8,
+        "get_reduction_factor": 32.0,
+        "useful_bytes": 5767168,
+        "fetched_bytes": 7802880,
+        "waste_pct": 26.089238845144358,
+        "modeled_s3_get_cost_per_1m_reqs_usd": 0.0125
+      },
+      {
+        "max_span_kib": 4096,
+        "raw_range_requests": 256,
+        "coalesced_gets": 2,
+        "get_reduction_factor": 128.0,
+        "useful_bytes": 5767168,
+        "fetched_bytes": 7847936,
+        "waste_pct": 26.513569937369518,
+        "modeled_s3_get_cost_per_1m_reqs_usd": 0.003125
+      }
+    ],
+    "tantivy": {
+      "num_rows": 100000,
+      "matched_rows": 20,
+      "tantivy_index_bytes": 1986885,
+      "tantivy_cold_open_and_search_ms": 1.888355,
+      "tantivy_cached_search_ms": 0.01723442,
+      "full_scan_like_ms": 0.163966,
+      "cached_speedup": 9.513868177751267
+    }
+  },
+  "htap_isolation": {
+    "isolation": [
+      {
+        "scenario": "OLTP Solo (Isolated OltpSieve Cache + FastPlan)",
+        "oltp_ops": 1200,
+        "oltp_qps": 895.9404713259105,
+        "oltp_latency": {
+          "samples": 1200,
+          "min_us": 2,
+          "p50_us": 886,
+          "p95_us": 2671,
+          "p99_us": 3009,
+          "max_us": 5971,
+          "mean_us": 1115.5425
+        },
+        "concurrent_olap_scans": 0,
+        "zero_lag_freshness_verified": true
+      },
+      {
+        "scenario": "OLTP Under 4 Concurrent Saturating OLAP Scans",
+        "oltp_ops": 1200,
+        "oltp_qps": 625.5005160652913,
+        "oltp_latency": {
+          "samples": 1200,
+          "min_us": 6,
+          "p50_us": 1445,
+          "p95_us": 2503,
+          "p99_us": 2957,
+          "max_us": 4331,
+          "mean_us": 1597.9408333333354
+        },
+        "concurrent_olap_scans": 4006,
+        "zero_lag_freshness_verified": true
+      }
+    ],
+    "wire_protocols": [
+      {
+        "protocol": "Arrow Flight SQL (2 MiB IPC stream)",
+        "rows_transferred": 15001,
+        "elapsed_ms": 42.497614000000006,
+        "throughput_rows_per_sec": 352984.52284874156
+      },
+      {
+        "protocol": "PostgreSQL pgwire v3 (row-oriented DataRow)",
+        "rows_transferred": 15001,
+        "elapsed_ms": 81.537176,
+        "throughput_rows_per_sec": 183977.42889697332
+      }
+    ],
+    "ivm_vs_full_scan": [
+      {
+        "mode": "DBSP Z-Set Incremental Update + Instant Read",
+        "ops_or_queries": 200,
+        "mean_us": 1.01,
+        "p99_us": 1
+      },
+      {
+        "mode": "Full Merge-on-Read SQL GROUP BY Re-Aggregation",
+        "ops_or_queries": 10,
+        "mean_us": 1801.1,
+        "p99_us": 2869
+      }
+    ]
+  },
+  "multimodal": {
+    "vector_comparison": [
+      {
+        "index_type": "Exact SIMD Linear Scan (ground truth)",
+        "vectors": 10000,
+        "dim": 64,
+        "build_ms": 0.0,
+        "footprint_kb": 2500.0,
+        "warm_qps": 1365.8381226276374,
+        "warm_p50_us": 729,
+        "warm_p99_us": 941,
+        "recall_at_10": 1.0,
+        "avg_remote_gets": 1.0,
+        "modeled_s3_cold_p50_ms": 79.4140625,
+        "max_posting_after_skew": 12000,
+        "skewed_p99_us": 941
+      },
+      {
+        "index_type": "HNSW (M=16, ef=64, graph RAM-resident)",
+        "vectors": 10000,
+        "dim": 64,
+        "build_ms": 793.97733,
+        "footprint_kb": 5308.2578125,
+        "warm_qps": 11412.684971091669,
+        "warm_p50_us": 84,
+        "warm_p99_us": 161,
+        "recall_at_10": 0.8235000000000002,
+        "avg_remote_gets": 17.015,
+        "modeled_s3_cold_p50_ms": 680.6,
+        "max_posting_after_skew": 0,
+        "skewed_p99_us": 245
+      },
+      {
+        "index_type": "Static IVF-SQ8 (nprobe=6, no rebalancing)",
+        "vectors": 10000,
+        "dim": 64,
+        "build_ms": 1987.077557,
+        "footprint_kb": 664.0,
+        "warm_qps": 6893.154349823379,
+        "warm_p50_us": 140,
+        "warm_p99_us": 209,
+        "recall_at_10": 0.9920000000000002,
+        "avg_remote_gets": 7.0,
+        "modeled_s3_cold_p50_ms": 110.0,
+        "max_posting_after_skew": 1405,
+        "skewed_p99_us": 609
+      },
+      {
+        "index_type": "SPFresh SQ8 + Vortex Rerank (LIRE + 2-RTT RangeGET)",
+        "vectors": 10000,
+        "dim": 64,
+        "build_ms": 1774.0767389999999,
+        "footprint_kb": 880.2001953125,
+        "warm_qps": 6710.06242974984,
+        "warm_p50_us": 146,
+        "warm_p99_us": 206,
+        "recall_at_10": 0.9960000000000001,
+        "avg_remote_gets": 47.0,
+        "modeled_s3_cold_p50_ms": 110.0,
+        "max_posting_after_skew": 128,
+        "skewed_p99_us": 227
+      },
+      {
+        "index_type": "SPFresh Puffin Blob Range-Read Decoder (uncached)",
+        "vectors": 10000,
+        "dim": 64,
+        "build_ms": 1774.0767389999999,
+        "footprint_kb": 880.2001953125,
+        "warm_qps": 4585.4632332399315,
+        "warm_p50_us": 216,
+        "warm_p99_us": 302,
+        "recall_at_10": 0.9960000000000001,
+        "avg_remote_gets": 7.0,
+        "modeled_s3_cold_p50_ms": 110.0,
+        "max_posting_after_skew": 128,
+        "skewed_p99_us": 227
+      }
+    ],
+    "spfresh_lire_splits_under_skew": 43,
+    "bm25_and_hybrid": [
+      {
+        "mode": "Tantivy Cached BM25 TopDocs + Roaring DV",
+        "docs": 8000,
+        "qps": 29261.736150826695,
+        "latency": {
+          "samples": 180,
+          "min_us": 17,
+          "p50_us": 34,
+          "p95_us": 48,
+          "p99_us": 74,
+          "max_us": 117,
+          "mean_us": 33.62222222222223
+        }
+      },
+      {
+        "mode": "Tantivy Cold Puffin Open + BM25 TopDocs",
+        "docs": 8000,
+        "qps": 2452.8040640019976,
+        "latency": {
+          "samples": 20,
+          "min_us": 374,
+          "p50_us": 402,
+          "p95_us": 424,
+          "p99_us": 518,
+          "max_us": 518,
+          "mean_us": 407.15
+        }
+      },
+      {
+        "mode": "Linear Tokenize + Okapi BM25 Scan (no index)",
+        "docs": 8000,
+        "qps": 92.80280641625983,
+        "latency": {
+          "samples": 20,
+          "min_us": 9968,
+          "p50_us": 10959,
+          "p95_us": 11439,
+          "p99_us": 11455,
+          "max_us": 11455,
+          "mean_us": 10775.599999999999
+        }
+      },
+      {
+        "mode": "End-to-End Hybrid RRF (Cold Vortex SPFresh+BM25 + Hot WAL)",
+        "docs": 2600,
+        "qps": 374.096524160706,
+        "latency": {
+          "samples": 50,
+          "min_us": 1328,
+          "p50_us": 2643,
+          "p95_us": 4057,
+          "p99_us": 4259,
+          "max_us": 4259,
+          "mean_us": 2672.6400000000003
+        }
+      }
+    ],
+    "graph_and_graphrag": [
+      {
+        "operation": "1-Hop Neighbors (Covering OUT Index + Vortex CSR)",
+        "nodes": 2600,
+        "edges": 10100,
+        "qps": 529.3976640433954,
+        "avg_visited": 5.0,
+        "latency": {
+          "samples": 30,
+          "min_us": 1524,
+          "p50_us": 1802,
+          "p95_us": 2225,
+          "p99_us": 3493,
+          "max_us": 3493,
+          "mean_us": 1887.9
+        }
+      },
+      {
+        "operation": "2-Hop RoaringTreemap BFS Traversal",
+        "nodes": 2600,
+        "edges": 10100,
+        "qps": 280.8527355608787,
+        "avg_visited": 21.033333333333335,
+        "latency": {
+          "samples": 30,
+          "min_us": 3180,
+          "p50_us": 3541,
+          "p95_us": 3837,
+          "p99_us": 3953,
+          "max_us": 3953,
+          "mean_us": 3560.1333333333337
+        }
+      },
+      {
+        "operation": "Shortest Path (up to 4 hops, single snapshot)",
+        "nodes": 2600,
+        "edges": 10100,
+        "qps": 154.28682074262875,
+        "avg_visited": 0.3,
+        "latency": {
+          "samples": 30,
+          "min_us": 1613,
+          "p50_us": 7039,
+          "p95_us": 7691,
+          "p99_us": 8351,
+          "max_us": 8351,
+          "mean_us": 6480.733333333332
+        }
+      },
+      {
+        "operation": "Hybrid GraphRAG (SPFresh+BM25 RRF -> 2-Hop BFS)",
+        "nodes": 2600,
+        "edges": 10100,
+        "qps": 14.397326923176273,
+        "avg_visited": 66.93333333333334,
+        "latency": {
+          "samples": 30,
+          "min_us": 42976,
+          "p50_us": 71359,
+          "p95_us": 92671,
+          "p99_us": 98559,
+          "max_us": 98559,
+          "mean_us": 69453.86666666667
+        }
+      }
+    ]
+  }
+}

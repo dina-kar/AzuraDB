@@ -1,0 +1,81 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/asura-core",
+    "crates/asura-storage",
+    "crates/asura-commit",
+    "crates/asura-compact",
+    "crates/asura-compute",
+    "crates/asura-server",
+    "crates/asura-bench",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+# Core async & RPC
+tokio = { version = "1.52", features = ["full"] }
+tokio-stream = "0.1"
+futures = "0.3"
+async-trait = "0.1"
+tonic = "0.14.9"
+prost = "0.14"
+http = "1.1"
+tower = "0.5"
+bytes = "1.11"
+parking_lot = "0.12"
+dashmap = "6.1"
+rand = "0.9"
+uuid = { version = "1.16", features = ["v4", "v7", "serde"] }
+chrono = "0.4"
+thiserror = "2.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+bincode = "1.3"
+clap = { version = "4.5", features = ["derive"] }
+
+# Arrow, DataFusion & Vortex (Late-2026 verified aligned stack)
+arrow = { version = "60.2.0", features = ["prettyprint", "ipc_compression"] }
+arrow-array = "60.2.0"
+arrow-schema = "60.2.0"
+arrow-flight = { version = "60.2.0", features = ["flight-sql"] }
+parquet = "60.2.0"
+datafusion = "56.0.0"
+datafusion-common = "56.0.0"
+datafusion-expr = "56.0.0"
+datafusion-catalog = "56.0.0"
+datafusion-execution = "56.0.0"
+datafusion-physical-plan = "56.0.0"
+datafusion-physical-expr = "56.0.0"
+datafusion-datasource = "56.0.0"
+vortex = { version = "0.97.0", features = ["object_store", "tokio", "files", "zstd"] }
+vortex-datafusion = "0.97.0"
+object_store = "0.14.3"
+
+# Caching, Bitmaps, Indexes, Compression, Allocator, Wire
+foyer = { version = "0.22.6", features = ["serde"] }
+roaring = "0.12.0"
+roaring-v11 = { package = "roaring", version = "0.11.5" }
+tantivy = "0.27.0"
+pgwire = { version = "0.43.0", default-features = false, features = ["server-api-ring", "client-api-ring", "pg-ext-types"] }
+sqlparser = "0.63.0"
+lz4_flex = "0.11"
+crc32fast = "1.4"
+xxhash-rust = { version = "0.8", features = ["xxh3", "xxh64"] }
+hashbrown = "0.15"
+mimalloc = "0.1.52"
+url = "2.5"
+tempfile = "3.19"
+hdrhistogram = "7.5"
+
+# Internal workspace crates
+asura-core = { path = "crates/asura-core" }
+asura-storage = { path = "crates/asura-storage" }
+asura-commit = { path = "crates/asura-commit" }
+asura-compact = { path = "crates/asura-compact" }
+asura-compute = { path = "crates/asura-compute" }

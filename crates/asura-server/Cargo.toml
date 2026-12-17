@@ -1,0 +1,24 @@
+[package]
+name = "asura-server"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+asura-storage.workspace = true
+asura-commit.workspace = true
+asura-compact.workspace = true
+asura-compute.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+mimalloc.workspace = true
+object_store.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+rand.workspace = true
+uuid.workspace = true
+arrow-array.workspace = true

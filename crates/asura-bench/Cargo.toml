@@ -1,0 +1,32 @@
+[package]
+name = "asura-bench"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+asura-storage.workspace = true
+asura-commit.workspace = true
+asura-compact.workspace = true
+asura-compute.workspace = true
+asura-server = { path = "../asura-server" }
+tokio.workspace = true
+futures.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+mimalloc.workspace = true
+object_store.workspace = true
+arrow-array.workspace = true
+arrow-schema.workspace = true
+arrow-flight.workspace = true
+datafusion.workspace = true
+vortex.workspace = true
+roaring.workspace = true
+pgwire.workspace = true
+tonic.workspace = true
+hdrhistogram.workspace = true
+rand.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+url.workspace = true

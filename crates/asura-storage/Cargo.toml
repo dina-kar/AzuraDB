@@ -1,0 +1,34 @@
+[package]
+name = "asura-storage"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+tokio.workspace = true
+futures.workspace = true
+async-trait.workspace = true
+bytes.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+bincode.workspace = true
+uuid.workspace = true
+crc32fast.workspace = true
+xxhash-rust.workspace = true
+object_store.workspace = true
+foyer.workspace = true
+roaring.workspace = true
+roaring-v11.workspace = true
+tantivy.workspace = true
+vortex.workspace = true
+vortex-datafusion.workspace = true
+arrow-array.workspace = true
+arrow-schema.workspace = true
+parquet.workspace = true
+datafusion-common.workspace = true
+datafusion-datasource.workspace = true
+tempfile.workspace = true
+tracing.workspace = true

@@ -1,0 +1,21 @@
+[package]
+name = "asura-compact"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+asura-storage.workspace = true
+asura-commit.workspace = true
+tokio.workspace = true
+bytes.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+object_store.workspace = true
+roaring.workspace = true
+vortex.workspace = true
+arrow-array.workspace = true
+arrow-schema.workspace = true
+uuid.workspace = true

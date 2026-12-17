@@ -1,0 +1,16 @@
+[package]
+name = "asura-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bytes.workspace = true
+parking_lot.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+xxhash-rust.workspace = true
+arrow-array.workspace = true
+arrow-schema.workspace = true
+tokio.workspace = true

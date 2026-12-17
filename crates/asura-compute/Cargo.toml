@@ -1,0 +1,40 @@
+[package]
+name = "asura-compute"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+asura-storage.workspace = true
+asura-commit.workspace = true
+asura-compact.workspace = true
+tokio.workspace = true
+tokio-stream.workspace = true
+futures.workspace = true
+async-trait.workspace = true
+bytes.workspace = true
+parking_lot.workspace = true
+dashmap.workspace = true
+hashbrown.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+xxhash-rust.workspace = true
+roaring.workspace = true
+object_store.workspace = true
+arrow.workspace = true
+arrow-array.workspace = true
+arrow-schema.workspace = true
+arrow-flight.workspace = true
+tonic.workspace = true
+prost.workspace = true
+datafusion.workspace = true
+datafusion-common.workspace = true
+datafusion-expr.workspace = true
+datafusion-catalog.workspace = true
+datafusion-execution.workspace = true
+datafusion-physical-plan.workspace = true
+datafusion-physical-expr.workspace = true
+vortex.workspace = true
+pgwire.workspace = true
+sqlparser.workspace = true

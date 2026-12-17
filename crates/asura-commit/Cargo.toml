@@ -1,0 +1,20 @@
+[package]
+name = "asura-commit"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+asura-core.workspace = true
+asura-storage.workspace = true
+tokio.workspace = true
+async-trait.workspace = true
+tonic.workspace = true
+http.workspace = true
+tower.workspace = true
+bytes.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+bincode.workspace = true
+lz4_flex.workspace = true
+crc32fast.workspace = true
+object_store.workspace = true
